@@ -1,0 +1,1 @@
+import{T as a}from"./chunk-HKSC2AC5.js";function m(n,o,r=new a){let t=n*Math.PI/180,e=o*Math.PI/180;return r.set(Math.cos(t)*Math.cos(e),Math.sin(t),-Math.cos(t)*Math.sin(e))}function s(n,o,r,t){let{x:e,y:c,z:u}=m(o,r);window.dispatchEvent(new CustomEvent("atlas-camera-look",{detail:{bodyId:n,normal:[e,c,u],heightScale:t}}))}export{m as a,s as b};
